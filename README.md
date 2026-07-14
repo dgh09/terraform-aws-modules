@@ -17,7 +17,7 @@ Every module ships with:
 | Module | Purpose | Status |
 |---|---|---|
 | [`vpc`](./modules/vpc) | Multi-AZ VPC with public/private subnets and a NAT gateway. | ✅ Ready |
-| `ecs-fargate` | Fargate cluster + service behind an ALB. | 🚧 Planned |
+| [`ecs-fargate`](./modules/ecs-fargate) | Fargate cluster + service behind an ALB, with IAM roles and CloudWatch logs. | ✅ Ready |
 | `rds-postgres` | Postgres RDS with parameter groups and backups. | 🚧 Planned |
 | `iam-baseline` | Baseline IAM roles/policies for CI, apps and humans. | 🚧 Planned |
 
